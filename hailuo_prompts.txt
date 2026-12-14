@@ -1,0 +1,124 @@
+# Hailuo MiniMax Video-01 Prompts — "नई घड़ी प्रोजेक्ट"
+# Copy-paste each line directly into Hailuo (hailuoai.com/video)
+# All prompts: Vertical 9:16, 6 seconds, cinematic 2D animation
+# Character descriptions included for consistency
+
+# ============================================================
+# SCENE 1: रहस्यमयी घड़ी (00:00–00:15) — 4 clips
+# ============================================================
+
+S01A: A mysterious golden antique pocket watch floating in infinite dark void, suspended in mid-air with no support, soft blue magical particles swirling around in slow orbits, warm golden glow, Roman numerals on white dial, three golden hands, small blue button at 3 o'clock pulsing softly, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S01B: Slow dolly camera moving closer to floating golden pocket watch in dark void, watch rotating gently 360 degrees over 6 seconds, blue magical particles forming spiral trails, brass case with subtle engravings, brown leather strap coiled beside it, blue button pulsing rhythmically, volumetric light rays, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S01C: Extreme close-up macro shot of golden watch dial, white face with black Roman numerals I through XII, three golden hands, small blue button at 3 o'clock glowing intensely, tiny magical sparks emitting from button, blue particles dancing across dial surface, depth of field blur background, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S01D: Extreme close-up of blue button being pressed by invisible finger, brilliant blue magical shockwave expanding outward in perfect circle filling entire screen, blue sparkles and light distortion radiating, screen transitions to frosted blue-white, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 2: आरव की मुलाकात (00:15–00:40) — 5 clips
+# ============================================================
+
+S02A: Tracking shot at eye level following 17-year-old Indian boy Aarav riding bicycle on dusty village road, wheatish skin, round face, large brown curious eyes, short curly black hair with strands on forehead, sky-blue cotton collar shirt top button open, dark brown cotton pants, black canvas sneakers white soles, blue school bag on shoulder, lean agile build, old houses and neem tree backdrop, dust motes in sunlight, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S02B: Low angle shot looking up at mysterious old shop wooden entrance, Aarav stopping bicycle and looking up with curiosity, raised eyebrows slightly open mouth, dust particles dancing in sunbeams, dim shop interior visible, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S02C: Over-shoulder POV from Aarav looking at wooden counter with golden magical watch resting on it, same watch from Scene 1: golden brass case, Roman numerals, blue button at 3 o'clock, brown leather strap, antique items on shelves behind (old clocks, radios, books), warm amber lighting from old lamp, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S02D: Close-up of Aarav's youthful lean hands gently lifting golden watch, fingers touching cold metal, watch emits subtle soft blue glow as lifted, Aarav's face reflected in watch case showing wonder and desire, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S02E: Two-shot medium: Aarav standing holding watch examining it, Old shopkeeper (75 years) seated on wooden chair behind counter, long white beard to chest, deep black knowing eyes, tilak on forehead, white hair in topknot with strands on forehead, white cotton kurta-pajama, saffron shawl draped over shoulders, wooden khadau sandals, rudraksha mala neck, iron kada right wrist, leaning on wooden staff, mysterious knowing smile eyes not crinkling, one eyebrow slightly raised, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 3: समय रुक गया (00:40–01:10) — 6 clips
+# ============================================================
+
+S03A: Handheld close-up of Aarav's thumb pressing blue button on golden watch, finger pressure visible, button clicks down, instant blue magical energy releases, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S03B: Wide shot village main street, blue magical wave expanding from Aarav in center washing over everything, moving cars freeze mid-motion, cyclist freezes foot on pedal, tea vendor freezes mid-pour, birds freeze mid-flight wings spread, dust motes freeze in air, entire world locks in place hard freeze zero micro-movement, blue tint overlays frozen world, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S03C: Circular dolly camera circling around Aarav at normal speed while world frozen, Aarav walks through frozen tableau touching frozen car door waving hand through frozen bird path standing beside frozen tea pour, expressions: disbelief wide eyes open mouth turning to joy big smile sparkling eyes, normal lighting on Aarav vs blue-tinted frozen world, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S03D: Close-up cricket ball frozen in mid-air inches from ground, Aarav's finger gently touches it solid as rock, Aarav's face in background pure childlike wonder and joy, lighting emphasizes impossibility, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S03E: Low angle shot Aarav jumping up in excitement arms raised big grin, blue school bag bounces, frozen world visible behind him, sunlight catches his face, pure uninhibited happiness, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S03F: Close-up Aarav pressing watch button again, blue wave reverses contracting back into watch, color returns to world blue tint fades, frozen car resumes motion, cyclist continues, tea pours, birds fly, Aarav smiles confidently nods slightly, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 4: घड़ी का खतरनाक रहस्य (01:10–01:40) — 6 clips
+# ============================================================
+
+S04A: Medium shot night Aarav's small bedroom posters on walls books on desk single table lamp on, Aarav sits on bed wearing same clothes holding golden watch close to face examining with curiosity, moonlight through window casts blue shadows, fan rotates slowly, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S04B: Extreme close-up watch dial, red glowing Devanagari text materializes on dial surface: "हर उपयोग = 1 घंटा जिंदगी कम", text pulses with red light, watch face glows intensely red, Roman numerals still visible underneath, terrifying beauty, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S04C: Close-up Aarav's large brown eyes, reflection of red warning text visible in pupils, eyebrows furrow, mouth opens slightly, sweat forms on forehead, pupils dilate in fear, light from watch illuminates face from below horror lighting, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S04D: Wide shot Aarav violently throws watch away, camera follows watch arc through air hits wall falls to floor corner, watch doesn't break starts glowing blue again on floor, Aarav in foreground hands clutching hair shoulders shaking despair, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S04E: Close-up Aarav's face buried in hands, fingers dig into hair, shoulders heave with silent sobs, tears escape between fingers, trembling lips, blue glow from watch in corner reflects on cheek, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S04F: Top-down bird's eye view Aarav curled into ball on bed facing away, watch in far corner glowing persistently blue pulse then red pulse alternating, room feels large and cold, fan shadow rotates, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 5: माँ की जिंदगी खतरे में (01:40–02:00) — 5 clips
+# ============================================================
+
+S05A: Two-shot morning same village road, Aarav (same clothes) walks holding mother's hand, Mother (38 years) fair skin round face large black eyes like Aarav's small bindi gentle smile, hair in bun sindoor in parting, light pink cotton saree simple border matching blouse slippers, mangalsutra small gold tops green glass bangles, both smiling peaceful, warm golden morning light, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S05B: Handheld camera shake sudden, Mother suddenly stumbles knees buckle, hand slips from Aarav's in slow motion, she falls backward eyes closing, Aarav reaches out but too late, dust kicks up, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S05C: Close-up Mother's face peaceful but unresponsive eyes closed limp, Aarav's hands frantically shake her shoulders, Aarav's face: shock wide eyes open mouth turning to terror furrowed brows gritted teeth, tears streaming, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S05D: Wide shot Aarav kneeling beside mother arms raised screaming for help, people walk past cyclist woman with water pot old man nobody stops, temple bell rings distance, cruel indifference, Aarav small helpless in center, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S05E: Extreme close-up Aarav's eyes: tears red-rimmed then resolve hardens, jaw sets, he looks at his pocket where watch glows faintly blue through fabric, determination replaces despair, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 6: सबसे बड़ा फैसला (02:00–02:25) — 5 clips
+# ============================================================
+
+S06A: Close-up Aarav's hand pulls golden watch from pocket, same watch golden case Roman numerals blue button brown strap, fingers tremble slightly, blue glow illuminates his face, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S06B: Extreme close-up watch dial, red warning text pulses again: "हर उपयोग = 1 घंटा जिंदगी कम", each pulse matches Aarav's heartbeat visual sync, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S06C: Close-up Aarav's eyes, rapid montage in reflection: Mother's smile → Warning text → Mother unconscious → His own face aging, tears fall, then jaw clenches eyes harden with fierce resolve, single tear tracks down cheek, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S06D: Slow motion thumb presses button, blue magical wave expands in silence, world freezes in blue tint, but Aarav and his mother remain in normal warm lighting highlighted as only moving things, one white hair appears at Aarav's temple subtle aging, shoulders drop slightly physical toll, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S06E: Tracking camera behind Aarav: he lifts mother effortlessly cradles her sprints toward hospital visible in distance, blue-frozen world around him frozen traffic frozen people, he moves at normal speed determined, camera low dynamic, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 7: माँ की जान बच गई (02:25–02:45) — 4 clips
+# ============================================================
+
+S07A: Hospital corridor white walls fluorescent lights benches, Aarav sits hands folded in prayer leg bouncing anxiously, quick cuts time passing: checks watch looks at OT door prays wipes sweat, lighting shifts harsh day to softer evening, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S07B: POV from Aarav's position: OT doors swing open, Dr. Sharma (45-50) emerges tall broad shoulders salt-and-pepper hair thin-frame glasses white doctor coat over light blue scrubs stethoscope around neck clipboard in hand, removes mask, warm tired satisfied smile, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S07C: Two-shot Dr. Sharma places hand on Aarav's shoulder speaks reassuringly, Aarav looks up hope rising, Doctor's expression professional kindness quiet pride, hospital corridor activity blurred background nurses stretchers monitors, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S07D: Close-up Aarav tears of joy stream down smiling face, touches doctor's feet in gratitude, then sudden awareness: his pocket emits faint blue pulse, he glances down startled, watch active again, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SCENE 8: आखिरी संदेश (02:45–03:00) — 5 clips
+# ============================================================
+
+S08A: Close-up golden watch in Aarav's hand dawn light, new message glows in soft gold Devanagari on dial: "समय अमूल्य है, इसे जीकर बिताओ", no red warning, peaceful golden glow, Roman numerals visible, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S08B: Close-up Aarav's face: serious reading transforms into gentle understanding smile, eyes soft crinkling at corners, shoulders relax completely weight lifted, black thread around neck (mother's gift) catches light, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S08C: Wide shot river ghat at sunrise, golden light on water stone steps, Aarav stands at edge watch in hand, throws it in gentle arc, camera follows watch aerial view of river, peaceful morning mist birds distant temple bells, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S08D: Underwater shot: watch sinks through clear green-blue water, sunlight rays pierce surface, watch glows one last time bright golden pulse then light dies, settles on sandy bottom among pebbles, ripples above, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+S08E: Back view silhouette: Aarav walks away from river up path, rising sun behind him perfect silhouette, black thread around neck flutters in breeze, he doesn't look back, head high shoulders light, walks into blinding golden light, screen slowly fades to black, vertical 9:16 aspect ratio, 6 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# TOTAL: 34 CLIPS
+# ============================================================
+# Generation order recommendation (priority = character close-ups first):
+# Day 1: S02E, S03A, S03D, S03E, S04B, S04C, S04E, S05C, S05E, S06A, S06B, S06C, S07D, S08A, S08B (15 clips - hardest)
+# Day 2: S01A, S01B, S01C, S01D, S02A, S02B, S02C, S02D, S03B, S03C, S03F, S04A, S04D, S04F, S05A, S05B, S05D, S06D, S06E, S07A, S07B, S07C, S08C, S08D, S08E (24 clips - but S07A is montage, may need 2 gens)
+# Note: Hailuo daily limit ~20-30, adjust as needed

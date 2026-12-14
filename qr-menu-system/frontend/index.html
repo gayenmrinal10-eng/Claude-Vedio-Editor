@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant QR Menu System</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Restaurant Menu</h1>
+    <p>Order from our menu</p>
+  </header>
+
+  <main class="container">
+    <div class="menu-grid" id="menuGrid">
+      <!-- Menu items will be loaded here -->
+    </div>
+
+    <div class="order-section" id="orderSection" style="display: none;">
+      <h2>Your Order</h2>
+      <div id="orderItems">
+        <!-- Order items will be displayed here -->
+      </div>
+      <div class="total">
+        <span>Total: $<span id="orderTotal">0</span></span>
+        <button onclick="placeOrder()" class="btn-primary">Place Order</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Load menu data
+    async function loadMenu() {
+      const response = await fetch('/api/menu');
+      const menuItems = await response.json();
+      renderMenu(menuItems);
+    }
+
+    // Render menu items
+    function renderMenu(items) {
+      const grid = document.getElementById('menuGrid');
+      grid.innerHTML = '';
+
+      items.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'menu-card';
+        card.innerHTML = `
+          <div class="card-image">
+            ${item.image_url ? `<img src="${item.image_url}" alt="${item.name}">` : `<div class="placeholder">🍽️</div>`}
+          </div>
+          <div class="card-info">
+            <h3>${item.name}</h3>
+            <p>${item.description || ''}</p>
+            <div class="card-price">$${item.price.toFixed(2)}</div>
+          </div>
+        `;
+
+        card.addEventListener('click', () => addToOrder(item));
+        grid.appendChild(card);
+      });
+    }
+
+    // Add item to order
+    function addToOrder(item) {
+      const orderSection = document.getElementById('orderSection');
+      orderSection.style.display = 'block';
+
+      const orderItems = document.getElementById('orderItems');
+
+      // Check if item already in order
+      const existing = orderItems.querySelector(`[data-id="${item.id}"]`);
+      if (existing) {
+        const qtyInput = existing.querySelector('.qty-input');
+        qtyInput.value = parseInt(qtyInput.value) + 1;
+      } else {
+        const itemDiv = document.createElement('div');
+        itemDiv.className = 'order-item';
+        itemDiv.setAttribute('data-id', item.id);
+        itemDiv.innerHTML = `
+          <span>${item.name}</span>
+          <input type="number" class="qty-input" min="1" value="1">
+          <span class="price">$${item.price.toFixed(2)} × 1</span>
+          <button class="remove-btn" data-id="${item.id}">×</button>
+        `;
+        orderItems.appendChild(itemDiv);
+      }
+
+      updateOrderTotal();
+    }
+
+    // Update order total
+    function updateOrderTotal() {
+      const totalEl = document.getElementById('orderTotal');
+      const priceEls = document.querySelectorAll('.order-item .price');
+      let total = 0;
+
+      priceEls.forEach(el => {
+        const priceStr = el.textContent.replace('$', '').trim();
+        const price = parseFloat(priceStr);
+        const qty = parseInt(el.parentElement.querySelector('.qty-input').value);
+        total += price * qty;
+      });
+
+      totalEl.textContent = total.toFixed(2);
+    }
+
+    // Remove item from order
+    function removeFromOrder(id) {
+      const orderItem = document.querySelector(`[data-id="${id}"]`);
+      if (orderItem) {
+        orderItem.remove();
+        updateOrderTotal();
+      }
+
+      // Hide order section if no items left
+      const orderItems = document.getElementById('orderItems');
+      if (orderItems.children.length === 0) {
+        document.getElementById('orderSection').style.display = 'none';
+      }
+    }
+
+    // Place order
+    async function placeOrder() {
+      const tableNumber = prompt('Enter table number (or "No table"):');
+      if (tableNumber === null) return;
+
+      const items = [];
+      document.querySelectorAll('.order-item').forEach(item => {
+        const name = item.querySelector('span').textContent;
+        const price = parseFloat(item.querySelector('.price').textContent.replace('$', '').trim());
+        const qty = parseInt(item.querySelector('.qty-input').value);
+        items.push({ name, price, quantity: qty });
+      });
+
+      if (items.length === 0) return;
+
+      const response = await fetch('/api/orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ tableNumber, items })
+      });
+
+      const result = await response.json();
+      alert(`Order placed! Order ID: ${result.id}\nTotal: $${result.totalAmount.toFixed(2)}`);
+
+      // Reset order
+      document.getElementById('orderItems').innerHTML = '';
+      document.getElementById('orderSection').style.display = 'none';
+      updateOrderTotal();
+
+      // Reload menu
+      loadMenu();
+    }
+
+    // Initialize
+    loadMenu();
+  </script>
+</body>
+</html>
+<style>
+  :root {
+    --primary: #000000;
+    --secondary: #FFFFFF;
+    --accent: #000000;
+    --muted: #888888;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--secondary);
+    color: var(--primary);
+  }
+
+  header {
+    background: var(--primary);
+    color: var(--secondary);
+    padding: 1rem 2rem;
+    text-align: center;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  header p {
+    margin: 0.5rem 0 0;
+    opacity: 0.8;
+    font-size: 0.9rem;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .menu-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  .menu-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .card-image {
+    height: 200px;
+    background: #f5f5f5;
+    overflow: hidden;
+  }
+
+  .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .card-image .placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    font-size: 3rem;
+  }
+
+  .card-info {
+    padding: 1rem;
+  }
+
+  .card-info h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+  }
+
+  .card-info p {
+    margin: 0 0 0.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  .card-price {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 1rem;
+  }
+
+  .order-section {
+    background: white;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  .order-section h2 {
+    margin: 0 0 1rem;
+    font-size: 1.2rem;
+  }
+
+  .order-items {
+    margin-bottom: 1rem;
+  }
+
+  .order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .order-item:last-child {
+    border-bottom: none;
+  }
+
+  .order-item .qty-input {
+    width: 40px;
+    text-align: center;
+    margin: 0 0.5rem;
+  }
+
+  .remove-btn {
+    background: none;
+    border: none;
+    color: #ff5252;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2rem;
+  }
+
+  .total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    border-top: 1px solid #eee;
+  }
+
+  .total span {
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+
+  .btn-primary {
+    background: var(--primary);
+    color: var(--secondary);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  .btn-primary:hover {
+    background: #333333;
+  }
+
+  @media (max-width: 480px) {
+    .container {
+      padding: 1rem;
+    }
+
+    header h1 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+</html>

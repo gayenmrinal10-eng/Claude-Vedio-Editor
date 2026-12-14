@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders Management</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">QR Menu Admin</div>
+    <span class="user-info">Restaurant: <span id="restaurantName"></span></span>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="menu.html">Menu Management</li>
+      <li><a href="orders.html" class="active">Orders</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <section id="ordersSection" class="section active">
+      <h2>Orders Management</h2>
+      <div class="orders-list">
+        <div id="ordersList">
+          <!-- Orders will be loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboardSection" class="section">
+      <h2>Dashboard</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" id="totalItems">0</div>
+          <div class="stat-label">Total Items</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="activeItems">0</div>
+          <div class="stat-label">Available Items</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Current restaurant ID
+    let currentRestaurantId = '';
+
+    // Initialize - get restaurant info
+    async function init() {
+      const response = await fetch('/api/restaurant');
+      const restaurant = await response.json();
+      currentRestaurantId = restaurant.id;
+      document.getElementById('restaurantName').textContent = restaurant.name;
+
+      // Load dashboard stats
+      await loadDashboardStats();
+
+      // Load orders
+      await loadOrders();
+    }
+
+    // Load dashboard stats
+    async function loadDashboardStats() {
+      const [menuResponse, ordersResponse] = await Promise.all([
+        fetch('/api/menu'),
+        fetch('/api/orders')
+      ]);
+
+      const menuItems = await menuResponse.json();
+      const orders = await ordersResponse.json();
+
+      document.getElementById('totalItems').textContent = menuItems.length;
+      document.getElementById('activeItems').textContent = menuItems.filter(m => m.is_available).length;
+    }
+
+    // Load orders
+    async function loadOrders() {
+      const response = await fetch('/api/orders');
+      const orders = await response.json();
+      renderOrders(orders);
+    }
+
+    // Render orders
+    function renderOrders(orders) {
+      const list = document.getElementById('ordersList');
+      list.innerHTML = '';
+
+      if (orders.length === 0) {
+        list.innerHTML = '<p class="empty-state">No orders yet</p>';
+        return;
+      }
+
+      orders.forEach(order => {
+        const statusClass = order.status;
+        const div = document.createElement('div');
+        div.className = 'order';
+        div.innerHTML = `
+          <div class="order-id">Order #${order.id.substring(0, 8)}</div>
+          <div class="order-details">
+            <div>Table: ${order.table_number || 'N/A'}</div>
+            <div>Items: ${order.items.length} item(s)</div>
+            <div>Total: $${order.total_amount.toFixed(2)}</div>
+          </div>
+          <div class="order-status ${statusClass}">
+            ${order.status}
+          </div>
+        `;
+
+        list.appendChild(div);
+      });
+    }
+
+    // Initialize on load
+    init();
+  </script>
+</body>
+</html>

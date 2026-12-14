@@ -1,0 +1,5 @@
+- Follow Brand Kit strictly; add new elements to Brand Kit before using them.
+- Treat Brand Kit as locked reference; never modify it directly during editing.
+- Move validated experiments from Editing Style to Brand Kit.
+- Follow the 8-step workflow in order for each project.
+- Update the last-updated date in brand-kit.md when modifying it.

@@ -1,0 +1,87 @@
+# Hailuo MiniMax Video-01 Prompts — 15 Seconds Each
+# "नई घड़ी प्रोजेक्ट" — 14 clips × 15s = 3:30 (slight buffer for editing)
+# Copy-paste each block directly into Hailuo
+# All: Vertical 9:16, 15 seconds, cinematic 2D animation
+
+# ============================================================
+# CLIP 1: Scene 1 Complete — Magic Watch Reveal (00:00–00:15)
+# ============================================================
+CLIP_01: A mysterious golden antique pocket watch floating in infinite dark void, suspended in mid-air, soft blue magical particles swirling in slow orbits, warm golden glow, Roman numerals on white dial, three golden hands, small blue button at 3 o'clock pulsing softly. Camera slowly dollies in over 6 seconds, watch rotates gently 360 degrees, blue particles form spiral trails, brass case with subtle engravings visible. Extreme close-up macro on dial: white face with black Roman numerals I-XII, blue button glowing intensely, tiny magical sparks emitting. Sudden close-up of button pressed, brilliant blue magical shockwave expands outward in perfect circle filling screen, blue sparkles and light distortion, screen transitions to frosted blue-white. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 2: Scene 2 Part 1 — Aarav Arrives & Enters Shop (00:15–00:30)
+# ============================================================
+CLIP_02: Tracking shot at eye level following 17-year-old Indian boy Aarav riding bicycle on dusty village road, wheatish skin, round face, large brown curious eyes, short curly black hair with strands on forehead, sky-blue cotton collar shirt top button open, dark brown cotton pants, black canvas sneakers white soles, blue school bag on shoulder, lean agile build. Old houses and neem tree backdrop, dust motes in sunlight. Low angle shot looking up at mysterious old shop wooden entrance, Aarav stops bicycle and looks up with curiosity, raised eyebrows slightly open mouth, dust particles dancing in sunbeams. Over-shoulder POV from Aarav looking at wooden counter with golden magical watch resting on it: golden brass case, Roman numerals, blue button at 3 o'clock, brown leather strap, antique items on shelves behind (old clocks, radios, books), warm amber lighting from old lamp. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 3: Scene 2 Part 2 — The Encounter (00:30–00:40)
+# ============================================================
+CLIP_03: Close-up of Aarav's youthful lean hands gently lifting golden watch, fingers touching cold metal, watch emits subtle soft blue glow as lifted, Aarav's face reflected in watch case showing wonder and desire. Two-shot medium: Aarav standing holding watch examining it, Old shopkeeper (75 years) seated on wooden chair behind counter, long white beard to chest, deep black knowing eyes, tilak on forehead, white hair in topknot with strands on forehead, white cotton kurta-pajama, saffron shawl draped over shoulders, wooden khadau sandals, rudraksha mala neck, iron kada right wrist, leaning on wooden staff, mysterious knowing smile eyes not crinkling, one eyebrow slightly raised. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 4: Scene 3 Part 1 — Time Freezes (00:40–00:55)
+# ============================================================
+CLIP_04: Handheld close-up of Aarav's thumb pressing blue button on golden watch, finger pressure visible, button clicks down, instant blue magical energy releases. Wide shot village main street, blue magical wave expanding from Aarav in center washing over everything, moving cars freeze mid-motion, cyclist freezes foot on pedal, tea vendor freezes mid-pour, birds freeze mid-flight wings spread, dust motes freeze in air, entire world locks in place hard freeze zero micro-movement, blue tint overlays frozen world. Circular dolly camera circling around Aarav at normal speed while world frozen, Aarav walks through frozen tableau touching frozen car door waving hand through frozen bird path standing beside frozen tea pour, expressions: disbelief wide eyes open mouth turning to joy big smile sparkling eyes, normal lighting on Aarav vs blue-tinted frozen world. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 5: Scene 3 Part 2 — Joy & Restart (00:55–01:10)
+# ============================================================
+CLIP_05: Close-up cricket ball frozen in mid-air inches from ground, Aarav's finger gently touches it solid as rock, Aarav's face in background pure childlike wonder and joy. Low angle shot Aarav jumping up in excitement arms raised big grin, blue school bag bounces, frozen world visible behind him, sunlight catches his face, pure uninhibited happiness. Close-up Aarav pressing watch button again, blue wave reverses contracting back into watch, color returns to world blue tint fades, frozen car resumes motion, cyclist continues, tea pours, birds fly, Aarav smiles confidently nods slightly. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 6: Scene 4 Part 1 — Night Discovery (01:10–01:25)
+# ============================================================
+CLIP_06: Medium shot night Aarav's small bedroom posters on walls books on desk single table lamp on, Aarav sits on bed wearing same clothes holding golden watch close to face examining with curiosity, moonlight through window casts blue shadows, fan rotates slowly. Extreme close-up watch dial, red glowing Devanagari text materializes on dial surface: "हर उपयोग = 1 घंटा जिंदगी कम", text pulses with red light, watch face glows intensely red, Roman numerals still visible underneath, terrifying beauty. Close-up Aarav's large brown eyes, reflection of red warning text visible in pupils, eyebrows furrow, mouth opens slightly, sweat forms on forehead, pupils dilate in fear, light from watch illuminates face from below horror lighting. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 7: Scene 4 Part 2 — Rejection & Despair (01:25–01:40)
+# ============================================================
+CLIP_07: Wide shot Aarav violently throws watch away, camera follows watch arc through air hits wall falls to floor corner, watch doesn't break starts glowing blue again on floor, Aarav in foreground hands clutching hair shoulders shaking despair. Close-up Aarav's face buried in hands, fingers dig into hair, shoulders heave with silent sobs, tears escape between fingers, trembling lips, blue glow from watch in corner reflects on cheek. Top-down bird's eye view Aarav curled into ball on bed facing away, watch in far corner glowing persistently blue pulse then red pulse alternating, room feels large and cold, fan shadow rotates. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 8: Scene 5 Part 1 — Mother Collapses (01:40–01:55)
+# ============================================================
+CLIP_08: Two-shot morning same village road, Aarav (same clothes) walks holding mother's hand, Mother (38 years) fair skin round face large black eyes like Aarav's small bindi gentle smile, hair in bun sindoor in parting, light pink cotton saree simple border matching blouse slippers, mangalsutra small gold tops green glass bangles, both smiling peaceful, warm golden morning light. Handheld camera shake sudden, Mother suddenly stumbles knees buckle, hand slips from Aarav's in slow motion, she falls backward eyes closing, Aarav reaches out but too late, dust kicks up. Close-up Mother's face peaceful but unresponsive eyes closed limp, Aarav's hands frantically shake her shoulders, Aarav's face: shock wide eyes open mouth turning to terror furrowed brows gritted teeth, tears streaming. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 9: Scene 5 Part 2 — Helplessness & Decision (01:55–02:00)
+# ============================================================
+CLIP_09: Wide shot Aarav kneeling beside mother arms raised screaming for help, people walk past cyclist woman with water pot old man nobody stops, temple bell rings distance, cruel indifference, Aarav small helpless in center. Extreme close-up Aarav's eyes: tears red-rimmed then resolve hardens, jaw sets, he looks at his pocket where watch glows faintly blue through fabric, determination replaces despair. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 10: Scene 6 — The Ultimate Choice (02:00–02:25)
+# ============================================================
+CLIP_10: Close-up Aarav's hand pulls golden watch from pocket, same watch golden case Roman numerals blue button brown strap, fingers tremble slightly, blue glow illuminates his face. Extreme close-up watch dial, red warning text pulses again: "हर उपयोग = 1 घंटा जिंदगी कम", each pulse matches Aarav's heartbeat visual sync. Close-up Aarav's eyes, rapid montage in reflection: Mother's smile → Warning text → Mother unconscious → His own face aging, tears fall, then jaw clenches eyes harden with fierce resolve, single tear tracks down cheek. Slow motion thumb presses button, blue magical wave expands in silence, world freezes in blue tint, but Aarav and his mother remain in normal warm lighting highlighted as only moving things, one white hair appears at Aarav's temple subtle aging, shoulders drop slightly physical toll. Tracking camera behind Aarav: he lifts mother effortlessly cradles her sprints toward hospital visible in distance, blue-frozen world around him frozen traffic frozen people, he moves at normal speed determined, camera low dynamic. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 11: Scene 7 Part 1 — Hospital Wait (02:25–02:35)
+# ============================================================
+CLIP_11: Hospital corridor white walls fluorescent lights benches, Aarav sits hands folded in prayer leg bouncing anxiously, quick cuts time passing: checks watch looks at OT door prays wipes sweat, lighting shifts harsh day to softer evening. POV from Aarav's position: OT doors swing open, Dr. Sharma (45-50) emerges tall broad shoulders salt-and-pepper hair thin-frame glasses white doctor coat over light blue scrubs stethoscope around neck clipboard in hand, removes mask, warm tired satisfied smile. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 12: Scene 7 Part 2 — Mother Saved & Watch Reacts (02:35–02:45)
+# ============================================================
+CLIP_12: Two-shot Dr. Sharma places hand on Aarav's shoulder speaks reassuringly, Aarav looks up hope rising, Doctor's expression professional kindness quiet pride, hospital corridor activity blurred background nurses stretchers monitors. Close-up Aarav tears of joy stream down smiling face, touches doctor's feet in gratitude, then sudden awareness: his pocket emits faint blue pulse, he glances down startled, watch active again. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 13: Scene 8 Part 1 — Final Message & Understanding (02:45–02:55)
+# ============================================================
+CLIP_13: Close-up golden watch in Aarav's hand dawn light, new message glows in soft gold Devanagari on dial: "समय अमूल्य है, इसे जीकर बिताओ", no red warning, peaceful golden glow, Roman numerals visible. Close-up Aarav's face: serious reading transforms into gentle understanding smile, eyes soft crinkling at corners, shoulders relax completely weight lifted, black thread around neck (mother's gift) catches light. Wide shot river ghat at sunrise, golden light on water stone steps, Aarav stands at edge watch in hand, throws it in gentle arc, camera follows watch aerial view of river, peaceful morning mist birds distant temple bells. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# CLIP 14: Scene 8 Part 2 — Letting Go & Walking Away (02:55–03:00+)
+# ============================================================
+CLIP_14: Underwater shot: watch sinks through clear green-blue water, sunlight rays pierce surface, watch glows one last time bright golden pulse then light dies, settles on sandy bottom among pebbles, ripples above. Back view silhouette: Aarav walks away from river up path, rising sun behind him perfect silhouette, black thread around neck flutters in breeze, he doesn't look back, head high shoulders light, walks into blinding golden light, screen slowly fades to black. Vertical 9:16 aspect ratio, 15 seconds duration, cinematic 2D animation style, high quality, smooth motion
+
+# ============================================================
+# SUMMARY: 14 CLIPS × 15s = 3:30 total
+# ============================================================
+# Generation order (all 14 can fit in one day if limit allows):
+# Priority 1 (character-heavy): CLIP_03, CLIP_06, CLIP_07, CLIP_08, CLIP_09, CLIP_10, CLIP_12, CLIP_13
+# Priority 2 (environment/action): CLIP_01, CLIP_02, CLIP_04, CLIP_05, CLIP_11, CLIP_14
+#
+# Naming: CLIP_01_watch_reveal.mp4, CLIP_02_aarav_arrives.mp4, CLIP_03_encounter.mp4,
+# CLIP_04_time_freezes.mp4, CLIP_05_joy_restart.mp4, CLIP_06_night_discovery.mp4,
+# CLIP_07_rejection.mp4, CLIP_08_mother_collapses.mp4, CLIP_09_decision.mp4,
+# CLIP_10_ultimate_choice.mp4, CLIP_11_hospital_wait.mp4, CLIP_12_mother_saved.mp4,
+# CLIP_13_final_message.mp4, CLIP_14_letting_go.mp4
